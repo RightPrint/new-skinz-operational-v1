@@ -8,6 +8,10 @@ New Skinz Operational V1 models and connects the core business lifecycle of New 
 
 Operational V1 was human-operated end-to-end, corrected where real use exposed workflow failures, and then frozen as a validated milestone.
 
+
+![New Skinz Operational V1 Owner Workspace](Owner_Home.png)
+
+
 ## What This Repository Is
 
 This repository is a **public proof and case-study layer** for New Skinz Operational V1.
@@ -26,7 +30,7 @@ The authoritative engineering repository, implementation source, internal develo
 
 * **Status:** Pre-production operational prototype
 * **Validation:** `V1-VAL-001 — PASS`
-* **Validated release:** `new-skinz-operational-v1.0`
+* * **Authoritative engineering release:** `new-skinz-operational-v1.0` — frozen in the private engineering repository after `V1-VAL-001 — PASS`
 * **Validated lifecycle:** Inquiry through Payment and Completed
 * **Business context:** New Skinz Coatings LLC, Hutchinson, Minnesota
 
@@ -62,3 +66,5 @@ This repository is **publicly viewable, but it is not an open-source release**.
 No general license is granted to reuse, modify, distribute, commercialize, or create derivative works from the included materials.
 
 See `RIGHTS.md` for details.
+
+
