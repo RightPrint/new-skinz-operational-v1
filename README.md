@@ -1,3 +1,5 @@
+https://new-skinz.pages.dev
+
 # New Skinz Operational V1
 
 **A human-validated pre-production operating system for a real small business.**
